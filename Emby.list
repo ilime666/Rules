@@ -12,7 +12,7 @@ DOMAIN-SUFFIX,clun.top
 DOMAIN-SUFFIX,favoritewife.com
 DOMAIN-SUFFIX,tanhuatv.set
 DOMAIN-SUFFIX,auroramedia.vip
-DOMAIN-SUFFIX,sfcj.org
+#DOMAIN-SUFFIX,sfcj.org
 DOMAIN-SUFFIX,tdck.fun
 DOMAIN-SUFFIX,qdzfreecdn.b-cdn.net
 DOMAIN-SUFFIX,media.nijigem.by
@@ -23,7 +23,7 @@ DOMAIN-SUFFIX,feiniu.lol
 DOMAIN-SUFFIX,785858.xyz
 DOMAIN-SUFFIX,123456789.lol
 DOMAIN-SUFFIX,staryuki.com
-DOMAIN-SUFFIX,liminalnet.com
+#DOMAIN-SUFFIX,liminalnet.com
 DOMAIN-SUFFIX,ciallo.party
 DOMAIN-SUFFIX,cn2gias.uk
 DOMAIN-SUFFIX,aiyinyue.com
@@ -36,7 +36,7 @@ IP-CIDR,192.99.35.111/32
 DOMAIN-SUFFIX,emby.my
 DOMAIN-SUFFIX,jingzhe.pro
 DOMAIN-SUFFIX,vban.xyz
-DOMAIN-SUFFIX,fworks-emby.webn.cc
+#DOMAIN-SUFFIX,fworks-emby.webn.cc
 DOMAIN-SUFFIX,okemby.org
 DOMAIN-SUFFIX,007.us.kg
 DOMAIN-SUFFIX,a.l0323.top
@@ -46,7 +46,7 @@ DOMAIN-SUFFIX,wedg.top
 DOMAIN-SUFFIX,cc.cd
 DOMAIN-SUFFIX,dnscf.dpdns.org
 DOMAIN-SUFFIX,okemby.org
-DOMAIN-SUFFIX,levilde.bond
+#DOMAIN-SUFFIX,levilde.bond
 DOMAIN-SUFFIX,faemby.vip
 DOMAIN-SUFFIX,klplay.top
 DOMAIN-SUFFIX,mooguu.top
